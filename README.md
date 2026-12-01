@@ -41,8 +41,8 @@ sistema-biblioteca/
 ## Organização dos arquivos:
 
 - ```biblioteca.py```: Arquivo principal, responsável pelo menu e funcionamento do sistema.
-- ```modulobiblioteca.py```: Contém funções de validação e tratamento de entradas.
-- ```arquivo_biblioteca.py```: Responsável pelas operações de leitura, gravação, busca e exclusão de livros.
+- ```modulo.py```: Contém funções de validação e tratamento de entradas.
+- ```arquivo.py```: Responsável pelas operações de leitura, gravação, busca e exclusão de livros.
 - ```biblioteca.json```: Arquivo utilizado para armazenar os dados.
 
 ## Como executar
