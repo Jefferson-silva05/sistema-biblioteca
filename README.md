@@ -56,11 +56,11 @@ Passos:
 
 1. Clone o repositório:
 
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/Jefferson-silva05/sistema-biblioteca.git
 
 2. Acesse a pasta do projeto:
 
-cd biblioteca
+cd sistema-biblioteca
 
 3. Execute o arquivo principal:
 
