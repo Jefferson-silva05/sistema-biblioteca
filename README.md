@@ -30,21 +30,20 @@ Para utilizar, selecione a opção `66` no menu principal.
 
 ### Estrutura do projeto
 ```
-biblioteca/
-│
+sistema-biblioteca/
 ├── biblioteca.py
-├── modulobiblioteca.py
-├── arquivo_biblioteca.py
+├── modulo.py
+├── arquivo.py
 ├── biblioteca.json
 └── README.md
 ```
 
 ## Organização dos arquivos:
 
-- "biblioteca.py": Arquivo principal, responsável pelo menu e funcionamento do sistema.
-- "modulobiblioteca.py": Contém funções de validação e tratamento de entradas.
-- "arquivo_biblioteca.py": Responsável pelas operações de leitura, gravação, busca e exclusão de livros.
-- "biblioteca.json": Arquivo utilizado para armazenar os dados.
+- ```biblioteca.py```: Arquivo principal, responsável pelo menu e funcionamento do sistema.
+- ```modulobiblioteca.py```: Contém funções de validação e tratamento de entradas.
+- ```arquivo_biblioteca.py```: Responsável pelas operações de leitura, gravação, busca e exclusão de livros.
+- ```biblioteca.json```: Arquivo utilizado para armazenar os dados.
 
 ## Como executar
 
